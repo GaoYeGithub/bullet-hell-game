@@ -1,6 +1,8 @@
 # Bullet Hell Game
 
 ![Game](https://hc-cdn.hel1.your-objectstorage.com/s/v3/317ac278e7125b4f7379e67b6b65df9c74199152_demo.gif)
+<img width="644" height="481" alt="boss" src="https://github.com/user-attachments/assets/2272f4da-e635-4403-9ed4-fada293837bd" />
+
 
 ## Overview
 Bullet Hell is a fast-paced shooter game where you control a player through waves of enemies. Your goal is to survive as long as possible while scoring points by defeating enemies and not dying.
